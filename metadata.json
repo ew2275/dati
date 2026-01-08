@@ -1,0 +1,6 @@
+
+{
+  "name": "智能题库助手",
+  "description": "一个能够自动识别Word文档内容并转换为美观、互动的选择题刷题小程序。支持填空转选择，自动评分及错题分析。",
+  "requestFramePermissions": []
+}
